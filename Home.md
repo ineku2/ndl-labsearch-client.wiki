@@ -1,1 +1,1 @@
-Welcome to the ndl-labsearch-client wiki!
+NDL LabSearch Clientの開発情報を掲載しています。
